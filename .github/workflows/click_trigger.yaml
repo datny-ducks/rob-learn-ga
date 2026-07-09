@@ -29,4 +29,5 @@ jobs:
         run: echo "${{ inputs.name }}"
       - name: "Would u like to own duck?"
         run: echo "${{ github.event.inputs.radio }}"
-        
+      - name: "Best animal in the world?"
+        run: echo "${{ vars.BEST_ANIMAL_IN_THE_WORLD}}"
