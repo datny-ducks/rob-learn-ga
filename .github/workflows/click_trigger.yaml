@@ -1,9 +1,29 @@
 name: Manual Flow
-
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Owner of Kaczkis"
+        default: Robert
+        required: true
+        type: string
+      radio: 
+        description: "Yes or No?"
+        default: YES
+        required: true
+        type: choice
+        options:
+          - YES
+          - YES
 
 jobs:
   my_manual_job:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Test" 
+      - name: "Basic test"
+        run: echo "Test"
+      - name: "Who owns the ducks"
+        run: echo "${{ inputs.name }}"
+      - name: "Would u like to own duck?"
+        run: echo "${{ github.event.inputs }}"
+        
