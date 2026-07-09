@@ -25,5 +25,5 @@ jobs:
       - name: "Who owns the ducks"
         run: echo "${{ inputs.name }}"
       - name: "Would u like to own duck?"
-        run: echo "${{ github.event.inputs }}"
+        run: echo "${{ github.event.inputs.radio }}"
         
